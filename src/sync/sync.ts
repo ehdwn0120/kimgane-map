@@ -87,7 +87,7 @@ export async function syncNow(): Promise<void> {
         if (navigator.onLine) noteError("동기화", e);
         useSync.setState({ error: msg });
         await setPending(/fetch|network|offline/i.test(msg) ? "offline" : "error");
-        break;
+        // 여기서 끝내지 않음: 그사이 새로 쓴 글이 있으면(again) 한 번 더 돌아야 올라감
       }
     } while (again);
   })().finally(() => { running = null; });
