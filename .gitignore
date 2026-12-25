@@ -27,3 +27,6 @@ dist-ssr
 # 테스트 스크린샷
 /*.png
 .preview/
+
+# 용량이 큰 스킬(122MB) — npx skills install -a claude-code 로 복원
+.claude/skills/design-taste-frontend/
