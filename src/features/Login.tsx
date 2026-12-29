@@ -78,7 +78,7 @@ export default function Login() {
           </form>
         ) : (
           <form onSubmit={(e) => { e.preventDefault(); void verify(); }}>
-            <p className="login-sent"><b>{email}</b>으로 보낸 숫자 코드를 넣어 주세요.<br /><span className="muted">메일이 안 보이면 스팸함도 확인해 주세요.</span></p>
+            <p className="login-sent"><b>{email}</b>으로 보낸 숫자 8자리를 넣어 주세요.<br /><span className="muted">메일이 안 보이면 스팸함도 확인해 주세요.</span></p>
             <label className="field">
               <span>코드</span>
               <input
@@ -90,14 +90,14 @@ export default function Login() {
                 maxLength={10}
                 value={code}
                 onChange={(e) => {
-                  const c = e.target.value.replace(/\D/g, "");
+                  const c = e.target.value.replace(/\D/g, "").slice(0, 8);
                   setCode(c);
-                  if (c.length === 6 || c.length === 8) void verify(c);
+                  if (c.length === 8) void verify(c);
                 }}
-                placeholder="123456"
+                placeholder="12345678"
               />
             </label>
-            <button className="btn btn-primary" disabled={busy || code.length < 6} style={{ width: "100%", marginTop: 14 }}>
+            <button className="btn btn-primary" disabled={busy || code.length < 8} style={{ width: "100%", marginTop: 14 }}>
               {busy ? "확인 중…" : "들어가기"}
             </button>
             <div className="login-row">
