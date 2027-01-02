@@ -8,7 +8,7 @@
       "sourceType": "github"
     },
     "design-taste-frontend": {
-      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
       "computedHash": "885144af31d84c86a175239f5afed5a1873440fb5238efd2c8ea100b48f9d445",
       "skillPath": "skills/taste-skill/SKILL.md",
       "source": "leonxlnx/taste-skill",
@@ -28,8 +28,15 @@
       "source": "Leonxlnx/imagegen-skills",
       "sourceType": "github"
     },
+    "impeccable": {
+      "commit": "a4c486206b5f17c7aab885bc314046352c62877a",
+      "computedHash": "48b10cd4340170104779e01ccabc54210976cf2366c556a0ec31e91275e3b20a",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    },
     "taste-copywriting": {
-      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
       "computedHash": "a28154560b68fb4e0c659df38eee0569394133d0bb15ab16b6d527a295ed11b0",
       "skillPath": "skills/taste-copywriting/SKILL.md",
       "source": "leonxlnx/taste-skill",
